@@ -5,7 +5,7 @@ The chain which executes tasks in the order they were passed. This class impleme
 // with common return type.
 // Of course instances of the tasks 
 // can be of different classes.
-ITask<int>[] tasks = {
+IChainedTask<int>[] tasks = {
   new Incrementor(),
   new Incrementor(),
   new Incrementor()
